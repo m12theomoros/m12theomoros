@@ -94,10 +94,16 @@ When I’m not programming, I often play chess ♟️ — it helps me sharpen my
 
 ## 📊 GitHub Stats:
 
-![](https://github-readme-stats.vercel.app/api/top-langs/?username=M12Theomoros&theme=blue-green&hide_border=false&include_all_commits=false&count_private=false&layout=compact)<br/>
+<p align="center">
+  <img src="https://github-readme-stats.tuhidulhossain.com/api/stats?username=M12Theomoros&show_icons=true&bg_color=0d1117&title_color=00c6ff&text_color=c9d1d9&icon_color=00c6ff&border_color=30363d" alt="GitHub Stats" />
+</p>
 
-![](https://nirzak-streak-stats.vercel.app/?user=M12Theomoros&theme=blue-green&hide_border=false)<br/>
+<p align="center">
+  <img src="https://github-readme-stats.tuhidulhossain.com/api/top-langs?username=M12Theomoros&bg_color=0d1117&title_color=00c6ff&text_color=c9d1d9&border_color=30363d" alt="Top Languages" />
+</p>
 
-![](https://github-readme-stats.vercel.app/api?username=M12Theomoros&theme=blue-green&hide_border=false&include_all_commits=false&count_private=false)
+<p align="center">
+  <img src="https://github-readme-stats.tuhidulhossain.com/api/streak?username=M12Theomoros&bg_color=0d1117&title_color=00c6ff&text_color=c9d1d9&icon_color=00c6ff&border_color=30363d" alt="GitHub Streak" />
+</p>
 
 ---
