@@ -5,13 +5,13 @@
 
 ## 💫 About Me: 
 
-I am currently focused on full-stack web development, delivering robust, secure, and innovative solutions to real-world problems across multiple sectors. I enjoy integrating AI into web applications to improve efficiency, modernize systems, and build scalable, future-ready solutions.
+I'm a Software Developer focused on full-stack web and cross-platform mobile development, building modern, secure, and scalable applications that solve real-world problems. I work across the entire software development lifecycle, from understanding requirements and designing solutions to implementation, integration, testing, and deployment. I'm particularly interested in AI and ML integration, backend engineering, and building reliable software systems.
 
 I am a CTF player 🕹️🔐, continuously enhancing my skills in security, problem-solving, and analyzing complex systems, including reverse engineering.
 
 I enjoy collaborating with like-minded developers 🤝 to build secure, meaningful systems that simplify complexity and create real impact. 🌐💡
 
-When I’m not programming, I often play chess ♟️ — it helps me sharpen my problem-solving, strategic thinking, and foresight, which I bring to my work in secure software development.
+Off the clock, I often play chess ♟️ — it helps me sharpen my problem-solving, strategic thinking, and foresight, qualities which I bring to my work in secure software development.
 
 ---
 
